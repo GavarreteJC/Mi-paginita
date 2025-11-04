@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedorNav">
+      <div class="logo">Logo</div>
+      <nav class="navegacion">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#Productos">Productos</a>
+        <a href="index.html#Servicios">Servicios</a>
+        <a href="index.html#Acercade">Acerca De</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+
+    <div class="contenedorTitulo">
+      <h1>Contáctanos</h1>
+    </div>
+  </header>
+
+  <main class="contenedorContacto">
+    <div class="contenedorFormularioContacto">
+      <div class="tituloContacto">
+        <h2>Formulario de Contacto</h2>
+        <hr />
+      </div>
+
+      <form
+        action="datosRecibidosFormulario.html"
+        method="post"
+        class="formulario"
+      >
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" required />
+
+        <label for="apellido">Apellido</label>
+        <input type="text" id="apellido" required />
+
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" required />
+
+        <label for="email">Correo</label>
+        <input type="email" id="email" required />
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" rows="5"></textarea>
+
+        <div class="contenedorBotones">
+          <button type="submit" class="btnEnviar">Enviar</button>
+          <button type="reset" class="btnClear">Limpiar</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <h2>Creado por: Gavarrete JC</h2>
+  </footer>
+</body>
+</html>
